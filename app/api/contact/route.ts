@@ -1,4 +1,3 @@
-
 import { NextResponse } from "next/server";
 import mysql from "mysql2/promise";
 
@@ -6,6 +5,7 @@ export async function POST(req: Request) {
   try {
     const body = await req.json();
     const { name, email, mobile, service, details } = body;
+    
 
 const connection = await mysql.createConnection({
   host: process.env.DB_HOST,
@@ -15,6 +15,7 @@ const connection = await mysql.createConnection({
   port: Number(process.env.DB_PORT),
 });
 
+   
 
     const [result] = await connection.execute(
       "INSERT INTO requests (name, email, mobile, service, details) VALUES (?, ?, ?, ?, ?)",
