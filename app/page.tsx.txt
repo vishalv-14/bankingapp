@@ -1,0 +1,115 @@
+export default function Home() {
+  return (
+    <main style={{ fontFamily: "Arial, sans-serif" }}>
+
+      {/* Header */}
+      <header style={{
+        display: "flex",
+        justifyContent: "space-between",
+        padding: "15px 40px",
+        background: "white",
+        boxShadow: "0 2px 5px rgba(0,0,0,0.1)"
+      }}>
+        <div style={{ display: "flex", alignItems: "center" }}>
+          <div style={{
+            width: "30px",
+            height: "30px",
+            background: "#0a3d91",
+            borderRadius: "50%",
+            marginRight: "10px"
+          }}></div>
+          <h2 style={{ color: "#0a3d91" }}>FinTrust Bank</h2>
+        </div>
+
+        <button style={{
+          background: "#0a3d91",
+          color: "white",
+          padding: "8px 18px",
+          border: "none",
+          borderRadius: "5px",
+          cursor: "pointer"
+        }}>
+          Login
+        </button>
+      </header>
+
+      {/* Hero Section */}
+      <section style={{
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center",
+        padding: "80px 60px",
+        background: "linear-gradient(to right, #0a3d91, #2a6fd6)",
+        color: "white"
+      }}>
+        <div>
+          <h1 style={{ fontSize: "42px", marginBottom: "20px" }}>
+            MAKE EVERYDAY <br /> MORE REWARDING
+          </h1>
+          <p style={{ marginBottom: "20px" }}>
+            Premium digital banking experience.
+          </p>
+          <button style={{
+            padding: "12px 25px",
+            border: "none",
+            background: "white",
+            color: "#0a3d91",
+            fontWeight: "bold",
+            borderRadius: "5px",
+            cursor: "pointer"
+          }}>
+            Explore Cards
+          </button>
+        </div>
+
+        <img
+          src="https://via.placeholder.com/320x200"
+          alt="card"
+          style={{ borderRadius: "10px" }}
+        />
+      </section>
+
+      {/* Features */}
+      <section style={{
+        display: "flex",
+        justifyContent: "space-around",
+        padding: "60px",
+        background: "#fff"
+      }}>
+        <div style={featureBox}>
+          <h3>Secure Banking</h3>
+          <p>Safe & encrypted transactions</p>
+        </div>
+
+        <div style={featureBox}>
+          <h3>Instant Approval</h3>
+          <p>Quick credit processing</p>
+        </div>
+
+        <div style={featureBox}>
+          <h3>Reward Points</h3>
+          <p>Earn cashback on spending</p>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer style={{
+        textAlign: "center",
+        padding: "20px",
+        background: "#0a3d91",
+        color: "white"
+      }}>
+        © 2026 FinTrust Bank
+      </footer>
+
+    </main>
+  );
+}
+
+const featureBox = {
+  width: "30%",
+  padding: "20px",
+  boxShadow: "0 4px 10px rgba(0,0,0,0.05)",
+  borderRadius: "10px",
+  textAlign: "center"
+};
